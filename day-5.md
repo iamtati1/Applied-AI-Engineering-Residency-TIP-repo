@@ -1,4 +1,6 @@
 # Day 5
+# Javascript
+
 function isPalindrome(x) {
   if (x < 0) return false;
   const str = x.toString();
