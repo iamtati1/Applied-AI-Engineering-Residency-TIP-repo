@@ -14,7 +14,7 @@ function twoSum(nums, target) {
 # can't use the same number twice
 
 # Python
-
+```py
 def twoSum(nums, target):
   for i, item in enumerate(nums):
   for j = i + 1, 
@@ -26,3 +26,4 @@ def (self, nums: List[int], target: int) -> List[int]
         for j in range(i+1, len(nums)):
             if nums[i] + nums[j] == target:
                 return [i, j]
+```

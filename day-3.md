@@ -1,5 +1,6 @@
 # Day 3
 # Javascript Solution
+```js
 var reverseString = function(s) {
     let left = 0;
     let right = s.length - 1;
@@ -11,8 +12,10 @@ var reverseString = function(s) {
         right--;
     }
 };
+```
 
 # Python Solution
+```py
 def reverseString(s):
     left = 0
     right = len(s) - 1
@@ -22,10 +25,10 @@ def reverseString(s):
 
         left += 1
         right -= 1
-
+```
 # Problem 2
 # Javascript
-
+```js
 const NumberOfVowels = (s) => {
 let vowels = ["a", "e", "i", "o", "u"];
 let count = 0;
@@ -41,8 +44,10 @@ for(let i = 0; i < s.length; i++) {
 }
 console.log(numberOfVowels("hello"));     // 2
 console.log(numberOfVowels("Tatiana"));   // 4
+```
 
 # Python
+```py
 def numberOfValues(s):
 vowels = "aeiou"
 count = 0
@@ -67,4 +72,4 @@ for 1, in range(len(s)):
 
     return count
 #
-
+```

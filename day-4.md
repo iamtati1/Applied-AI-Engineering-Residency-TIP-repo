@@ -1,5 +1,6 @@
 # Day 4
 # Javascript
+```js
 const containsDuplicate = (nums) => {
     const seen = {};
 
@@ -13,9 +14,10 @@ const containsDuplicate = (nums) => {
 
     return false;
 };
+```
 
 # Python
-
+```py
 def containsDuplicate(nums):
     seen = {}
 
@@ -26,5 +28,5 @@ def containsDuplicate(nums):
         seen[num] = true
 
     return false
-
+```
 

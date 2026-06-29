@@ -1,4 +1,5 @@
 # Day 5
+```js
 function isPalindrome(x) {
   if (x < 0) return false;
   const str = x.toString();
@@ -11,8 +12,9 @@ function isPalindrome(x) {
   }
   return true;
 }
-
+```
 # Python
+```py
 def is_palindrome(x):
     if x < 0:
         return False
@@ -29,3 +31,4 @@ def is_palindrome(x):
         right -= 1
 
     return True
+```
